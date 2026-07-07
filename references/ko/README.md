@@ -53,6 +53,6 @@
 - **Calendly**: 모든 미팅 초대 대상에게 스케줄링 링크 공유; 수동적 바이럴 배포
 
 ## 관련 Gingiris Skills
-- 전체 버전: https://clawhub.ai/skill/gingiris-launch
-- 모든 스킬: https://clawhub.ai/user/gingiris
+- 전체 버전: https://clawhub.ai/gingiris-1031/skills/gingiris-launch
+- 모든 스킬: https://clawhub.ai/gingiris-1031
 - 팔로우: [@WeiYipei on X](https://x.com/WeiYipei)
