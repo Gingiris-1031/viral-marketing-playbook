@@ -1,3 +1,11 @@
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=viral-marketing-playbook"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill viral-marketing-playbook` · Free tool: [CPM calculator](https://tools.gingiris.com/tools/cpm-calculator/?utm_source=github&utm_medium=readme&utm_campaign=viral-marketing-playbook) · [Skill page](https://tools.gingiris.com/skills/?utm_source=github&utm_medium=readme&utm_campaign=viral-marketing-playbook) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 # 🔁 Viral Loop Design — Referral, Invite & Share Mechanics
 
 Products don't go viral by accident; virality is engineered. This playbook teaches the engineering: **loop anatomy** (referral vs. invite vs. content loops), **K-factor math** (calculate your viral coefficient, model growth scenarios), **incentive design** (what to offer referrers and referred users — and what demonstrably doesn't work), and **share triggers** (the moments in a user journey where sharing feels natural instead of begged-for). Includes worked examples from Dropbox, Slack, and Notion.
@@ -27,4 +35,4 @@ MIT-0 — free forever, no attribution required.
 
 ---
 
-*By Iris (生姜 Iris) · ex-COO @ AFFiNE · [gingiris.tools](https://gingiris.tools) · [ClawHub](https://clawhub.ai/gingiris-1031)*
+*By Iris (生姜 Iris) · ex-COO @ AFFiNE · [tools.gingiris.com](https://tools.gingiris.com) · [ClawHub](https://clawhub.ai/gingiris-1031)*
